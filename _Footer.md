@@ -1,1 +1,0 @@
-![](https://pbs.twimg.com/profile_images/1190247216583249920/o1L6Luyp_400x400.jpg)
